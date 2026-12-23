@@ -1,16 +1,35 @@
-## Hi there 👋
+# Morning, I'm OconnellTiffany175 🎨
 
-<!--
-**OconnellTiffany175/OconnellTiffany175** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small tools, big plans. Freelance developer.
 
-Here are some ideas to get you started:
+### Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧪 Exploring side projects
+- 📚 Learning Scala and TypeScript
+- 🔨 Building a game prototype
+
+### Tech I use
+
+- `Zig`
+- `Bash`
+- `Rust & Linux`
+- `HTML & CSS`
+- `Lua`
+
+### Quick intro
+
+- 🔭 Currently building a data pipeline
+- 🗣️ Native Croatian, fluent Hebrew
+
+### Away from the keyboard
+
+- Loves dogs and writing
+- Usually outside when the weather cooperates
+
+### Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+### Spoken languages
+
+- Native Swedish, learning Hebrew
